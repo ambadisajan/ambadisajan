@@ -1,27 +1,48 @@
 <h1 align="center">Hi 👋, I'm Ambadi Sajan</h1>
 
-<h3 align="center">
-Final Year B.Tech Student | Computer Science with Artificial Intelligence
-</h3>
-
 <p align="center">
-Python Developer • AI & Machine Learning Enthusiast • Computer Vision • Generative AI
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00C2FF&center=true&vCenter=true&width=700&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Computer+Vision+Developer;Final+Year+CSE+(AI)+Student;Building+Real-World+AI+Applications" alt="Typing SVG" />
+  </a>
 </p>
 
 ---
 
 ## 👨‍💻 About Me
 
-🎓 Final Year B.Tech Student in Computer Science with Artificial Intelligence.
+🎓 Final Year B.Tech Student in **Computer Science with Artificial Intelligence**
 
-💻 Passionate about Software Development, Artificial Intelligence, Machine Learning, Computer Vision, and Backend Development.
+💡 Passionate about **Software Development, Artificial Intelligence, Machine Learning, Computer Vision, and Generative AI**
 
-🚀 I enjoy building real-world AI applications that solve practical problems.
+🚀 I enjoy building intelligent applications that solve real-world problems.
 
-🌱 Currently learning:
-- Generative AI
+🌱 **Currently Learning**
 - Large Language Models (LLMs)
+- Generative AI
 - Backend Development
+
+💼 **Open to Opportunities**
+- Software Engineer
+- Python Developer
+- AI/ML Engineer
+
+---
+
+## 🌐 Connect with Me
+
+<p align="left">
+<a href="https://www.linkedin.com/in/ambadisajan-ai/" target="_blank">
+<img src="https://skillicons.dev/icons?i=linkedin" height="45"/>
+</a>
+
+<a href="mailto:ambadisoumya188@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail" height="45"/>
+</a>
+
+<a href="https://github.com/ambadisajan" target="_blank">
+<img src="https://skillicons.dev/icons?i=github" height="45"/>
+</a>
+</p>
 
 ---
 
@@ -29,73 +50,85 @@ Python Developer • AI & Machine Learning Enthusiast • Computer Vision • Ge
 
 ### Languages
 
-- Python
-- Java
-- C
+<p>
+<img src="https://skillicons.dev/icons?i=python,java,c,html,css,javascript" />
+</p>
 
 ### AI / Machine Learning
 
-- TensorFlow
-- OpenCV
-- Scikit-learn
-- NumPy
-- Pandas
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
+</p>
 
 ### Tools
 
-- Git
-- GitHub
-- Firebase
-- VS Code
-
-### Web
-
-- HTML
-- CSS
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,firebase" />
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🧠 Emotion Detection System
-
-Developed a real-time emotion detection system using Python, TensorFlow, OpenCV, and CNNs.
-
----
+Developed a real-time emotion detection system using **Python, TensorFlow, OpenCV, and Convolutional Neural Networks (CNNs)** for facial emotion recognition through a webcam.
 
 ### 📚 AI Flashcard Generator
-
-Built an AI-powered Flashcard Generator that converts educational content into interactive flashcards using LLMs.
-
----
+Built an AI-powered flashcard generator that converts study materials into interactive flashcards using **Python, LLMs, and Prompt Engineering**.
 
 ### ✏️ Automatic Drawing Machine
-
-Designed an embedded system capable of converting digital images into hand-drawn sketches using ESP32 and stepper motors.
-
----
-
-## 📜 Certifications
-
-- IBM Artificial Intelligence Analyst
-- AI & ML Internship – IBM SkillsBuild
-- Agnirva AI Internship
-- NPTEL – Introduction to LLMs
-- IEEE Prompt Engineering
-- NukeLabs IoT Workshop
+Designed and developed an embedded system that converts digital images into physical sketches using **ESP32, stepper motors, and motion control**.
 
 ---
 
-## 📫 Connect With Me
+## 📊 GitHub Stats
 
-📧 Email
+<p align="center">
 
-ambadisoumya188@gmail.com
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ambadisajan&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-💼 LinkedIn
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ambadisajan&layout=compact&theme=tokyonight&hide_border=true"/>
 
-https://linkedin.com/in/ambadisajan-ai
+</p>
 
-🌐 GitHub
+---
 
-https://github.com/ambadisajan
+## 🔥 GitHub Streak
+
+<p align="center">
+
+<img src="https://streak-stats.demolab.com?user=ambadisajan&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=ambadisajan&theme=tokyonight&margin-w=15&margin-h=15&no-frame=true"/>
+
+</p>
+
+---
+
+## 📈 Profile Views
+
+<p align="left">
+
+<img src="https://komarev.com/ghpvc/?username=ambadisajan&label=Profile%20Views&color=0e75b6&style=flat"/>
+
+</p>
+
+---
+
+## 💡 Quote
+
+> **"Code • Learn • Build • Innovate 🚀"**
+
+---
+
+<p align="center">
+⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me. ⭐
+</p>
